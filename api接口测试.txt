@@ -1,0 +1,4 @@
+http://localhost:8080/api/videos
+http://localhost:8080/api/users
+http://localhost:8080/api/categories
+http://localhost:8080/api/comments
